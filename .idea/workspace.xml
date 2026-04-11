@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d6e83122-1d0b-4126-8e4c-d29817625112" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/.codex_extract/extract_word_text.ps1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/extract_xlsx_text.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/render_markdown_to_docx.ps1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/初稿模版.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/初稿模版.utf8.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/南京乡村旅游点.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/南京晓庄学院毕业论文开题报告.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/南京晓庄学院毕业论文开题报告.utf8.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/旅游社会管理学院-毕业论文格式样本.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/旅游社会管理学院-毕业论文格式样本.utf8.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/论文撰写格式要求.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/论文撰写格式要求.utf8.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/论文框架.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.codex_extract/论文框架.utf8.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/南京乡村旅游点.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/论文框架.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/课题设计指南-南京乡村旅游点发展路径.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/课题设计指南-南京乡村旅游点发展路径.md" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3C2DVYp4WTsLcmhm3brEHf174ZI" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.analyze_for_paper_enhanced.executor": "Run",
+    "Python.district_analysis.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "//wsl.localhost/Ubuntu/home/bell/YJ",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-PY-241.17890.14" />
+        <option value="bundled-python-sdk-5b207ade9991-7e9c3bbb6e34-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-241.17890.14" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="d6e83122-1d0b-4126-8e4c-d29817625112" name="更改" comment="" />
+      <created>1775574795349</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775574795349</updated>
+      <workItem from="1775574796484" duration="1553000" />
+      <workItem from="1775898093218" duration="4365000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/YJ$district_analysis.coverage" NAME="district_analysis 覆盖结果" MODIFIED="1775575010002" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/paper" />
+    <SUITE FILE_PATH="coverage/YJ$analyze_for_paper_enhanced.coverage" NAME="analyze_for_paper_enhanced 覆盖结果" MODIFIED="1775901452271" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
+  </component>
+</project>
